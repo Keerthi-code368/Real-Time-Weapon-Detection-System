@@ -1,0 +1,197 @@
+[2025-09-23 13:33:22] ALERT: Detected 'tie' with confidence 0.53.
+[2025-09-23 13:33:23] ALERT: Detected 'tie' with confidence 0.51.
+[2025-09-23 13:33:25] ALERT: Detected 'tie' with confidence 0.58.
+[2025-09-23 13:33:26] ALERT: Detected 'tie' with confidence 0.52.
+[2025-09-23 13:33:32] ALERT: Detected 'tie' with confidence 0.52.
+[2025-09-23 13:33:38] ALERT: Detected 'tie' with confidence 0.50.
+[2025-09-23 13:33:38] ALERT: Detected 'tie' with confidence 0.59.
+[2025-09-23 13:33:39] ALERT: Detected 'tie' with confidence 0.52.
+[2025-09-23 13:33:42] ALERT: Detected 'cat' with confidence 0.57.
+[2025-09-23 13:33:43] ALERT: Detected 'cell phone' with confidence 0.68.
+[2025-09-23 13:33:43] ALERT: Detected 'refrigerator' with confidence 0.54.
+[2025-09-23 13:33:44] ALERT: Detected 'cell phone' with confidence 0.77.
+[2025-09-23 13:33:45] ALERT: Detected 'tie' with confidence 0.62.
+[2025-09-23 13:33:46] ALERT: Detected 'suitcase' with confidence 0.86.
+[2025-09-23 13:33:47] ALERT: Detected 'suitcase' with confidence 0.69.
+[2025-09-23 13:33:48] ALERT: Detected 'suitcase' with confidence 0.77.
+[2025-09-23 13:33:56] ALERT: Detected 'cell phone' with confidence 0.84.
+[2025-09-23 13:33:58] ALERT: Detected 'cat' with confidence 0.57.
+[2025-09-23 13:33:59] ALERT: Detected 'cell phone' with confidence 0.56.
+[2025-09-23 13:33:59] ALERT: Detected 'cell phone' with confidence 0.51.
+[2025-09-23 13:34:00] ALERT: Detected 'bottle' with confidence 0.58.
+[2025-09-23 13:39:54] ALERT: Detected 'bottle' with confidence 0.60.
+[2025-09-23 13:39:54] ALERT: Detected 'bottle' with confidence 0.59.
+[2025-09-23 13:39:55] ALERT: Detected 'bottle' with confidence 0.68.
+[2025-09-23 13:39:56] ALERT: Detected 'bottle' with confidence 0.56.
+[2025-09-23 13:39:57] ALERT: Detected 'bottle' with confidence 0.61.
+[2025-09-23 13:39:58] ALERT: Detected 'bottle' with confidence 0.56.
+[2025-09-23 13:39:58] ALERT: Detected 'bottle' with confidence 0.56.
+[2025-09-23 13:40:07] ALERT: Detected 'cell phone' with confidence 0.56.
+[2025-09-23 13:41:24] ALERT: Detected 'bottle' with confidence 0.51.
+[2025-09-23 13:41:25] ALERT: Detected 'vase' with confidence 0.54.
+[2025-09-23 13:41:32] ALERT: Detected 'cell phone' with confidence 0.56.
+[2025-09-23 13:41:32] ALERT: Detected 'cell phone' with confidence 0.65.
+[2025-09-23 13:41:34] ALERT: Detected 'cell phone' with confidence 0.60.
+[2025-09-23 13:41:35] ALERT: Detected 'remote' with confidence 0.64.
+[2025-09-23 13:41:52] ALERT: Detected 'bottle' with confidence 0.52.
+[2025-09-23 13:41:56] ALERT: Detected 'bottle' with confidence 0.61.
+[2025-09-23 13:41:56] ALERT: Detected 'bottle' with confidence 0.50.
+[2025-09-23 13:41:58] ALERT: Detected 'toothbrush' with confidence 0.56.
+[2025-09-23 13:41:59] ALERT: Detected 'toothbrush' with confidence 0.87.
+[2025-09-23 13:42:00] ALERT: Detected 'toothbrush' with confidence 0.70.
+[2025-09-23 13:42:00] ALERT: Detected 'toothbrush' with confidence 0.73.
+[2025-09-23 13:42:51] ALERT: Weapon detected near a person.
+[2025-09-23 13:42:55] ALERT: Weapon detected near a person.
+[2025-09-23 13:42:56] ALERT: Weapon detected near a person.
+[2025-09-23 13:42:57] ALERT: Weapon detected near a person.
+[2025-09-23 13:42:57] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:00] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:10] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:16] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:33] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:36] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:37] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:37] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:38] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:39] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:39] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:40] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:41] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:41] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:45] ALERT: Weapon detected near a person.
+[2025-09-23 13:43:55] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:19] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:20] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:21] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:21] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:22] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:23] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:25] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:43] ALERT: Weapon detected near a person.
+[2025-09-23 13:44:52] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:03] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:04] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:05] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:12] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:13] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:14] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:16] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:18] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:20] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:21] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:21] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:22] ALERT: Weapon detected near a person.
+[2025-09-23 13:45:23] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:08] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:08] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:09] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:12] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:13] ALERT: Weapon detected near a person.
+[2025-09-23 13:46:29] ALERT: Weapon detected near a person.
+[2025-09-23 13:48:08] ALERT: cell phone detected with confidence 0.90.
+[2025-09-23 13:48:08] ALERT: person detected with confidence 0.74.
+[2025-09-23 13:48:09] ALERT: cell phone detected with confidence 0.92.
+[2025-09-23 13:48:09] ALERT: person detected with confidence 0.70.
+[2025-09-23 13:48:09] ALERT: cell phone detected with confidence 0.92.
+[2025-09-23 13:48:09] ALERT: person detected with confidence 0.72.
+[2025-09-23 13:48:10] ALERT: cell phone detected with confidence 0.94.
+[2025-09-23 13:48:10] ALERT: person detected with confidence 0.82.
+[2025-09-23 13:48:11] ALERT: person detected with confidence 0.87.
+[2025-09-23 13:48:11] ALERT: cell phone detected with confidence 0.83.
+[2025-09-23 13:48:12] ALERT: cell phone detected with confidence 0.87.
+[2025-09-23 13:48:12] ALERT: person detected with confidence 0.82.
+[2025-09-23 13:48:25] ALERT: person detected with confidence 0.92.
+[2025-09-23 13:48:25] ALERT: toothbrush detected with confidence 0.76.
+[2025-09-23 13:48:26] ALERT: person detected with confidence 0.90.
+[2025-09-23 13:48:26] ALERT: toothbrush detected with confidence 0.71.
+[2025-09-23 13:48:27] ALERT: person detected with confidence 0.91.
+[2025-09-23 13:48:27] ALERT: toothbrush detected with confidence 0.75.
+[2025-09-23 13:48:29] ALERT: person detected with confidence 0.92.
+[2025-09-23 13:48:29] ALERT: bottle detected with confidence 0.60.
+[2025-09-23 18:23:52] ALERT: person detected with confidence 0.80.
+[2025-09-23 18:23:52] ALERT: cell phone detected with confidence 0.73.
+[2025-09-23 18:23:53] ALERT: person detected with confidence 0.75.
+[2025-09-23 18:23:53] ALERT: cell phone detected with confidence 0.70.
+[2025-09-23 18:23:55] ALERT: cell phone detected with confidence 0.73.
+[2025-09-23 18:23:55] ALERT: person detected with confidence 0.51.
+[2025-09-23 18:23:57] ALERT: cell phone detected with confidence 0.95.
+[2025-09-23 18:23:57] ALERT: person detected with confidence 0.53.
+[2025-09-23 18:24:03] ALERT: banana detected with confidence 0.70.
+[2025-09-23 18:24:03] ALERT: person detected with confidence 0.57.
+[2025-09-23 18:24:07] ALERT: person detected with confidence 0.79.
+[2025-09-23 18:24:07] ALERT: bottle detected with confidence 0.76.
+[2025-09-23 18:24:08] ALERT: person detected with confidence 0.77.
+[2025-09-23 18:24:08] ALERT: bottle detected with confidence 0.68.
+[2025-09-23 18:24:11] ALERT: person detected with confidence 0.74.
+[2025-09-23 18:24:11] ALERT: bottle detected with confidence 0.63.
+[2025-09-23 18:24:13] ALERT: bottle detected with confidence 0.68.
+[2025-09-23 18:24:13] ALERT: person detected with confidence 0.61.
+[2025-09-23 18:24:20] ALERT: person detected with confidence 0.79.
+[2025-09-23 18:24:20] ALERT: cell phone detected with confidence 0.73.
+[2025-09-23 18:24:21] ALERT: person detected with confidence 0.83.
+[2025-09-23 18:24:21] ALERT: cell phone detected with confidence 0.81.
+[2025-09-23 18:24:26] ALERT: person detected with confidence 0.77.
+[2025-09-23 18:24:26] ALERT: tennis racket detected with confidence 0.70.
+[2025-09-23 18:24:37] ALERT: tennis racket detected with confidence 0.86.
+[2025-09-23 18:24:37] ALERT: baseball bat detected with confidence 0.71.
+[2025-09-23 18:24:37] ALERT: person detected with confidence 0.61.
+[2025-09-23 18:24:44] ALERT: cell phone detected with confidence 0.91.
+[2025-09-23 18:24:44] ALERT: person detected with confidence 0.66.
+[2025-09-23 18:24:48] ALERT: cell phone detected with confidence 0.82.
+[2025-09-23 18:24:48] ALERT: person detected with confidence 0.79.
+[2025-09-23 19:27:19] ALERT: Weapon detected near a person.
+[2025-09-23 19:27:19] ALERT: Weapon detected near a person.
+[2025-09-23 19:27:20] ALERT: Weapon detected near a person.
+[2025-09-23 19:27:21] ALERT: Weapon detected near a person.
+[2025-09-23 19:28:07] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:18] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:19] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:20] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:20] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:21] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:22] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:22] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:24] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:25] ALERT: Weapon detected near a person.
+[2025-09-23 19:41:26] ALERT: Weapon detected near a person.
+[2025-09-24 10:15:47] ALERT: Weapon detected near a person.
+[2025-09-24 10:15:47] ALERT: Weapon detected near a person.
+[2025-09-24 10:15:48] ALERT: Weapon detected near a person.
+[2025-09-24 12:03:04] ALERT: Weapon detected near a person.
+[2025-09-24 12:03:06] ALERT: Weapon detected near a person.
+[2025-09-24 12:03:07] ALERT: Weapon detected near a person.
+[2025-09-24 12:03:08] ALERT: Weapon detected near a person.
+[2025-09-24 12:03:08] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:41] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:42] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:42] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:43] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:44] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:57] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:57] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:58] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:59] ALERT: Weapon detected near a person.
+[2025-09-24 12:07:59] ALERT: Weapon detected near a person.
+[2025-09-24 12:08:24] ALERT: Weapon detected near a person.
+[2025-09-24 12:08:26] ALERT: Weapon detected near a person.
+[2025-09-24 12:08:28] ALERT: Weapon detected near a person.
+[2025-09-24 12:08:29] ALERT: Weapon detected near a person.
+[2025-09-24 12:10:29] ALERT: Weapon(s) detected: scissors
+[2025-09-24 12:10:29] ALERT: Weapon(s) detected: scissors, scissors
+[2025-09-24 12:10:30] ALERT: Weapon(s) detected: scissors, scissors
+[2025-09-24 12:11:23] ALERT: Weapon detected near a person.
+[2025-09-24 12:11:24] ALERT: Weapon detected near a person.
+[2025-09-24 12:11:25] ALERT: Weapon detected near a person.
+[2025-09-24 12:11:26] ALERT: Weapon detected near a person.
+[2025-09-24 12:11:27] ALERT: Weapon detected near a person.
+[2025-09-24 12:11:28] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:05] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:19] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:20] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:20] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:21] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:38] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:39] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:40] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:40] ALERT: Weapon detected near a person.
+[2025-09-24 12:20:41] ALERT: Weapon detected near a person.
